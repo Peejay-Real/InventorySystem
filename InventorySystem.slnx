@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="InventorySystem/InventorySystem.vbproj" Id="48d7da0f-ad54-4541-8f7d-83d3337f17d4" />
+  <Project Path="InventorySystemSetup/InventorySystemSetup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
